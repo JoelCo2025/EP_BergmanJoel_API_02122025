@@ -1,3 +1,49 @@
 <resources>
-    <string name="app_name">EP_BergmanJoel_API_02122025</string>
+    <string name="app_name">Fake Store App</string>
+
+    <!-- Menú Principal -->
+    <string name="menu_title">Menú Principal</string>
+    <string name="view_products">Ver Productos</string>
+    <string name="add_product">Agregar Producto</string>
+    <string name="products_list">Lista de todos los productos</string>
+    <string name="create_new_product">Crear un nuevo producto</string>
+
+    <!-- Lista de Productos -->
+    <string name="products">Productos</string>
+    <string name="no_products">No hay productos disponibles</string>
+    <string name="loading">Cargando...</string>
+
+    <!-- Detalle de Producto -->
+    <string name="product_detail">Detalle del Producto</string>
+    <string name="description">Descripción</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Eliminar</string>
+
+    <!-- Formulario -->
+    <string name="new_product">Nuevo Producto</string>
+    <string name="edit_product">Editar Producto</string>
+    <string name="title_hint">Título del producto</string>
+    <string name="price_hint">Precio</string>
+    <string name="category_hint">Categoría</string>
+    <string name="description_hint">Descripción</string>
+    <string name="image_url_hint">URL de la imagen</string>
+    <string name="save">Guardar Producto</string>
+    <string name="update">Actualizar Producto</string>
+
+    <!-- Mensajes -->
+    <string name="product_created">Producto creado exitosamente</string>
+    <string name="product_updated">Producto actualizado exitosamente</string>
+    <string name="product_deleted">Producto eliminado</string>
+    <string name="error_loading">Error al cargar productos</string>
+    <string name="error_creating">Error al crear producto</string>
+    <string name="error_updating">Error al actualizar producto</string>
+    <string name="error_deleting">Error al eliminar</string>
+    <string name="error_network">Error de conexión</string>
+
+    <!-- Validaciones -->
+    <string name="field_required">Este campo es requerido</string>
+    <string name="enter_title">Ingrese el título</string>
+    <string name="enter_price">Ingrese el precio</string>
+    <string name="enter_category">Ingrese la categoría</string>
+    <string name="enter_description">Ingrese la descripción</string>
 </resources>
